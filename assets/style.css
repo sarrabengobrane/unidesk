@@ -1,0 +1,192 @@
+/* UniDesk - feuille de style. Palette : #2b6777 #c8d8e4 #ffffff #f2f2f2 #52ab98
+   Nuances foncées dérivées : #1b4452 (profond), #1e3a43 (texte). */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap");
+
+:root {
+  --principal: #2b6777;
+  --profond: #1b4452;
+  --clair: #c8d8e4;
+  --accent: #52ab98;
+  --texte: #1e3a43;
+}
+
+/* ---- Fond animé : dégradé en mouvement + bulles lumineuses flottantes ---- */
+.stApp {
+  background: linear-gradient(-45deg, #1b4452, #2b6777, #3b8591, #52ab98, #2b6777);
+  background-size: 400% 400%;
+  animation: degrade 24s ease infinite;
+}
+.stApp::before, .stApp::after {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  pointer-events: none;
+  z-index: 0;
+}
+.stApp::before {
+  background:
+    radial-gradient(circle at 15% 25%, rgba(200, 216, 228, .28) 0, transparent 22%),
+    radial-gradient(circle at 80% 15%, rgba(82, 171, 152, .35) 0, transparent 20%),
+    radial-gradient(circle at 70% 80%, rgba(255, 255, 255, .16) 0, transparent 24%);
+  animation: flotte 28s ease-in-out infinite;
+}
+.stApp::after {
+  background:
+    radial-gradient(circle at 30% 80%, rgba(82, 171, 152, .30) 0, transparent 18%),
+    radial-gradient(circle at 90% 55%, rgba(200, 216, 228, .22) 0, transparent 16%),
+    radial-gradient(circle at 5% 60%, rgba(255, 255, 255, .12) 0, transparent 14%);
+  animation: flotte 36s ease-in-out infinite reverse;
+}
+[data-testid="stAppViewContainer"] { position: relative; z-index: 1; background: transparent; }
+[data-testid="stHeader"] { background: transparent; }
+
+@keyframes degrade {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes flotte {
+  0%   { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  50%  { transform: translate3d(3%, -4%, 0) scale(1.08) rotate(6deg); }
+  100% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stApp, .stApp::before, .stApp::after { animation: none; }
+}
+
+/* ---- Carte centrale « verre dépoli » ---- */
+[data-testid="stMainBlockContainer"] {
+  background: rgba(255, 255, 255, .94);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 2rem 2.4rem 2.4rem !important;
+  margin: 1.2rem auto;
+  max-width: 1180px;
+  box-shadow: 0 24px 60px rgba(12, 40, 50, .28);
+}
+[data-testid="stSidebar"] { box-shadow: 4px 0 24px rgba(12, 40, 50, .18); }
+
+/* ---- Typographie ---- */
+h1, h2, h3, .marque { font-family: "Poppins", "Segoe UI", sans-serif !important; letter-spacing: -.01em; }
+h2 { color: var(--profond); }
+
+/* ---- Boutons ---- */
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"] {
+  background: linear-gradient(135deg, #1b4452, #2b6777);
+  border: 0; border-radius: 999px; padding: .5rem 1.4rem;
+  box-shadow: 0 6px 16px rgba(27, 68, 82, .30);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+[data-testid="stBaseButton-primary"]:hover, [data-testid="stBaseButton-primaryFormSubmit"]:hover {
+  transform: translateY(-2px); box-shadow: 0 10px 22px rgba(27, 68, 82, .38);
+}
+[data-testid="stBaseButton-secondary"], [data-testid="stBaseButton-secondaryFormSubmit"] {
+  border-radius: 999px; border-color: var(--principal); color: var(--profond);
+  transition: transform .15s ease, background .15s ease;
+}
+[data-testid="stBaseButton-secondary"]:hover, [data-testid="stBaseButton-secondaryFormSubmit"]:hover {
+  transform: translateY(-1px); background: var(--clair);
+}
+
+/* ---- Bandeau de marque ---- */
+.bandeau {
+  display: flex; align-items: center; gap: 1rem;
+  background: linear-gradient(135deg, #1b4452, #2b6777);
+  border-radius: 16px; border-bottom: 4px solid var(--accent);
+  padding: .9rem 1.3rem; margin-bottom: 1.2rem; color: #fff;
+}
+.bandeau .marque { font-size: 1.6rem; font-weight: 700; line-height: 1.1; color: #fff; }
+.bandeau .slogan { font-size: .92rem; color: #fff; opacity: .95; }
+
+/* ---- Page d'accueil ---- */
+.hero {
+  background: linear-gradient(135deg, #1b4452 0%, #2b6777 60%, #3b8591 100%);
+  border-radius: 20px; padding: 2.6rem 2.2rem; color: #fff; margin-bottom: 1.2rem;
+  position: relative; overflow: hidden;
+}
+.hero::after {
+  content: ""; position: absolute; right: -60px; top: -60px; width: 260px; height: 260px;
+  border-radius: 50%; background: radial-gradient(circle, rgba(82,171,152,.55), transparent 70%);
+  animation: flotte 14s ease-in-out infinite;
+}
+.hero h1 { color: #fff; font-size: 2.5rem; margin: 0 0 .4rem; padding: 0; }
+.hero p { color: #fff; font-size: 1.1rem; max-width: 36rem; margin: 0; opacity: .95; }
+.cartes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1rem 0 1.4rem; }
+.carte {
+  background: #fff; border: 1px solid var(--clair); border-radius: 16px; padding: 1.2rem;
+  box-shadow: 0 6px 18px rgba(27, 68, 82, .08); transition: transform .2s ease, box-shadow .2s ease;
+}
+.carte:hover { transform: translateY(-4px); box-shadow: 0 14px 28px rgba(27, 68, 82, .16); }
+.carte .num {
+  display: inline-flex; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  align-items: center; justify-content: center; background: var(--principal);
+  color: #fff; font-weight: 700; margin-bottom: .5rem;
+}
+.carte h4 { margin: 0 0 .3rem; color: var(--profond); font-family: "Poppins", sans-serif; }
+.carte p { margin: 0; color: var(--texte); font-size: .95rem; }
+@media (max-width: 800px) { .cartes { grid-template-columns: 1fr; } .hero h1 { font-size: 1.9rem; } }
+
+/* ---- Pastilles ---- */
+.pastille {
+  display: inline-block; padding: .1rem .65rem; border-radius: 999px;
+  font-size: .8rem; font-weight: 600; margin-right: .3rem;
+}
+.p-clair { background: var(--clair); color: #1e3a43; }
+.p-accent { background: var(--accent); color: #10303a; }
+.p-fonce { background: var(--principal); color: #fff; }
+
+/* ---- Chronologie d'un ticket ---- */
+.chrono { display: flex; margin: .8rem 0 1.2rem; }
+.chrono .etape { flex: 1; text-align: center; position: relative; color: #6b8590; }
+.chrono .etape::before {
+  content: ""; position: absolute; top: 15px; left: -50%; width: 100%; height: 3px;
+  background: var(--clair); z-index: 0;
+}
+.chrono .etape:first-child::before { display: none; }
+.chrono .etape.fait::before { background: var(--accent); }
+.chrono .point {
+  position: relative; z-index: 1; width: 32px; height: 32px; border-radius: 50%;
+  margin: 0 auto .3rem; display: flex; align-items: center; justify-content: center;
+  background: #fff; border: 3px solid var(--clair); font-weight: 700; color: #6b8590;
+}
+.chrono .etape.fait .point { background: var(--principal); border-color: var(--principal); color: #fff; }
+.chrono .etape.fait { color: var(--profond); }
+.chrono .titre { font-weight: 600; font-size: .92rem; }
+.chrono .date { font-size: .78rem; min-height: 1rem; }
+
+/* ---- Pastille d'alerte (« À vérifier », « Doublon probable ») ---- */
+.p-alerte { background: #ffe3b8; color: #6b3f00; }
+
+/* ---- Page de connexion unique : carte centrée sur le fond animé ---- */
+[data-testid="stMainBlockContainer"]:has(.st-key-carte_connexion) {
+  background: transparent; box-shadow: none; backdrop-filter: none;
+  max-width: 540px; padding-top: 7vh !important;
+}
+.st-key-carte_connexion {
+  background: rgba(240, 244, 247, .97); border-radius: 28px;
+  padding: 2.4rem 2.4rem 1.6rem;
+  box-shadow: 0 30px 70px rgba(8, 30, 40, .42);
+}
+.login-marque {
+  display: flex; align-items: center; justify-content: center; gap: .7rem;
+  font-family: "Poppins", "Segoe UI", sans-serif; font-weight: 700;
+  font-size: 2.3rem; line-height: 1; color: var(--profond); letter-spacing: -.02em;
+}
+.login-sous-titre { text-align: center; color: #5f7882; margin: .6rem 0 1.5rem; }
+.st-key-carte_connexion [data-testid="stForm"] { padding: 0; border: 0; }
+.st-key-carte_connexion [data-baseweb="input"],
+.st-key-carte_connexion [data-baseweb="base-input"] {
+  border-radius: 14px; background: #e3eef0;
+}
+.st-key-carte_connexion [data-baseweb="input"] { border: 1px solid var(--clair); }
+.st-key-carte_connexion [data-baseweb="input"]:focus-within {
+  border-color: var(--principal); box-shadow: 0 0 0 3px rgba(43, 103, 119, .22);
+}
+.st-key-carte_connexion input { padding-top: .75rem; padding-bottom: .75rem; }
+.st-key-carte_connexion [data-testid="stBaseButton-primaryFormSubmit"] {
+  border-radius: 16px; padding: .95rem 1.4rem; font-size: 1.05rem; font-weight: 600;
+  margin-top: .4rem;
+  background: linear-gradient(135deg, #1b4452, #2b6777 55%, #52ab98);
+}
+.st-key-carte_connexion [data-testid="stBaseButton-tertiary"] { color: var(--principal); font-weight: 600; }
+.st-key-carte_connexion [data-testid="stCaptionContainer"] { text-align: center; }

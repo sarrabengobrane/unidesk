@@ -1,0 +1,289 @@
+texte,categorie,urgence
+"Je n'arrive pas à m'inscrire et la date limite d'inscription est ce soir, merci d'agir immédiatement.",Scolarité,Haute
+Mon nom ne figure pas sur la liste des examens qui commencent demain matin.,Scolarité,Haute
+Urgent : j'ai besoin d'une attestation de scolarité aujourd'hui pour renouveler ma carte de séjour.,Scolarité,Haute
+"Erreur dans mon relevé de notes, le jury de délibération se réunit demain.",Scolarité,Haute
+Mon inscription administrative a été annulée par erreur et je ne peux plus passer les examens.,Scolarité,Haute
+"Je suis bloqué, sans attestation d'inscription je perds mon stage qui débute lundi.",Scolarité,Haute
+"Une note éliminatoire a été saisie à tort, le délai de réclamation expire aujourd'hui.",Scolarité,Haute
+La convocation à l'examen de rattrapage de demain ne m'a pas été envoyée.,Scolarité,Haute
+"Deux examens de mon emploi du temps sont programmés à la même heure cette semaine, c'est très urgent.",Scolarité,Haute
+Le dépôt de mon dossier de soutenance ferme ce soir et la scolarité refuse ma fiche d'inscription.,Scolarité,Haute
+J'ai été déclaré absent à un examen auquel j'ai assisté et je risque l'exclusion.,Scolarité,Haute
+"Il me faut mon relevé de notes en urgence, le concours de master clôture demain.",Scolarité,Haute
+Je ne suis affecté à aucun groupe et les contrôles obligatoires commencent aujourd'hui.,Scolarité,Haute
+"Une de mes notes du semestre est incorrecte sur le relevé, je souhaite une vérification.",Scolarité,Moyenne
+Je voudrais demander un changement de groupe de travaux dirigés à cause d'un conflit d'horaire.,Scolarité,Moyenne
+Mon attestation de réussite n'est pas encore disponible alors que je dois préparer mon dossier de master.,Scolarité,Moyenne
+La moyenne affichée pour le module de génie logiciel ne correspond pas à mes résultats.,Scolarité,Moyenne
+J'ai envoyé un certificat médical pour justifier mon absence mais elle apparaît toujours injustifiée.,Scolarité,Moyenne
+"Mon nom est mal orthographié sur la carte d'étudiant, merci de corriger.",Scolarité,Moyenne
+Je n'ai pas reçu de réponse à ma demande de réorientation déposée il y a deux semaines.,Scolarité,Moyenne
+L'emploi du temps publié comporte un chevauchement entre deux cours.,Scolarité,Moyenne
+Je souhaite faire une demande de double correction pour l'examen de bases de données.,Scolarité,Moyenne
+Ma demande de transfert vers une autre filière est en attente depuis un mois.,Scolarité,Moyenne
+La note de contrôle continu n'a pas été ajoutée à mon dossier pédagogique.,Scolarité,Moyenne
+Je voudrais retirer une copie de mon relevé de notes de l'année précédente dans les prochains jours.,Scolarité,Moyenne
+Mon module validé l'an dernier n'est pas pris en compte dans mon inscription.,Scolarité,Moyenne
+Pourriez-vous m'indiquer la date de la rentrée du second semestre ?,Scolarité,Faible
+"Je voudrais savoir comment obtenir une attestation de scolarité, rien de pressé.",Scolarité,Faible
+Quelles sont les modalités pour s'inscrire à une option libre l'année prochaine ?,Scolarité,Faible
+Où peut-on consulter le calendrier universitaire de cette année ?,Scolarité,Faible
+Simple question sur les coefficients des modules de la licence en informatique.,Scolarité,Faible
+Je souhaite mettre à jour mon adresse postale dans mon dossier étudiant quand ce sera possible.,Scolarité,Faible
+Quels sont les horaires d'ouverture du bureau de la scolarité ?,Scolarité,Faible
+Est-il possible d'avoir des informations sur les conditions de passage en troisième année ?,Scolarité,Faible
+À quelle période les diplômes de l'année dernière seront-ils remis ?,Scolarité,Faible
+Je me renseigne sur la procédure de réorientation pour plus tard.,Scolarité,Faible
+Pouvez-vous me préciser le nombre de crédits nécessaires pour valider le semestre ?,Scolarité,Faible
+J'aimerais proposer d'afficher l'emploi du temps des cours plus tôt à l'avenir.,Scolarité,Faible
+"Comment demander une copie du règlement des examens, ce n'est pas urgent.",Scolarité,Faible
+Ma bourse n'a pas été versée depuis trois mois et je ne peux plus payer mon loyer.,Bourse,Haute
+La date limite de dépôt du dossier de bourse est aujourd'hui et le formulaire est refusé.,Bourse,Haute
+"Urgent, ma bourse a été suspendue sans explication et je n'ai plus de quoi me nourrir.",Bourse,Haute
+Mon propriétaire menace de m'expulser car le virement de la bourse n'est toujours pas arrivé.,Bourse,Haute
+Le recours contre le refus de bourse doit être déposé avant demain.,Bourse,Haute
+"La bourse a été virée sur un mauvais compte bancaire, je suis sans aucune ressource.",Bourse,Haute
+Mon allocation d'études est bloquée et je dois régler mes frais de foyer ce soir sous peine d'exclusion.,Bourse,Haute
+Mon dossier de bourse a disparu alors que la commission statue demain.,Bourse,Haute
+"Je suis en grande difficulté financière, il me faut une aide sociale immédiatement.",Bourse,Haute
+"Le paiement de ma bourse a été annulé par erreur, c'est très urgent.",Bourse,Haute
+Il me manque l'attestation de boursier exigée aujourd'hui pour garder mon logement universitaire.,Bourse,Haute
+Aucun versement de bourse reçu ce trimestre et je n'ai plus d'argent pour le transport vers les examens.,Bourse,Haute
+La plateforme des bourses ferme à minuit et ma demande n'est pas enregistrée.,Bourse,Haute
+"Le montant de la bourse reçu ce mois est inférieur au montant habituel, merci de vérifier.",Bourse,Moyenne
+Ma demande de bourse est toujours en cours de traitement depuis six semaines.,Bourse,Moyenne
+Je souhaite changer le relevé d'identité bancaire utilisé pour le versement de ma bourse.,Bourse,Moyenne
+Le versement de la bourse a un retard de deux semaines par rapport à mes camarades.,Bourse,Moyenne
+Ma demande d'aide sociale a été refusée et je voudrais déposer un recours.,Bourse,Moyenne
+Un document a été signalé manquant dans mon dossier de bourse alors que je l'ai fourni.,Bourse,Moyenne
+"La situation financière de ma famille a changé, je voudrais faire réexaminer mon échelon de bourse.",Bourse,Moyenne
+Je n'ai pas reçu la notification de décision concernant le renouvellement de ma bourse.,Bourse,Moyenne
+Le prêt universitaire que j'ai demandé n'apparaît pas dans mon espace étudiant.,Bourse,Moyenne
+Il y a une erreur dans le revenu parental enregistré dans mon dossier de bourse.,Bourse,Moyenne
+Je n'ai touché que la moitié de la tranche de bourse prévue ce trimestre.,Bourse,Moyenne
+Mon statut de boursier n'est pas mis à jour et on me demande de payer les frais d'inscription.,Bourse,Moyenne
+J'attends toujours la réponse à ma réclamation sur le calcul de mon allocation.,Bourse,Moyenne
+Quelles sont les conditions pour bénéficier d'une bourse l'année prochaine ?,Bourse,Faible
+Je voudrais connaître le calendrier habituel des versements de la bourse.,Bourse,Faible
+Pouvez-vous m'indiquer la liste des pièces à fournir pour une future demande de bourse ?,Bourse,Faible
+Existe-t-il des bourses de mérite pour les étudiants en informatique ?,Bourse,Faible
+Simple demande d'information sur les bourses de mobilité à l'étranger.,Bourse,Faible
+Où se trouve le bureau des bourses et des œuvres universitaires ?,Bourse,Faible
+"Comment est calculé le montant de l'aide financière, juste par curiosité.",Bourse,Faible
+Un étudiant redoublant peut-il garder son droit à la bourse ?,Bourse,Faible
+"Je me renseigne sur le prêt universitaire pour le semestre prochain, rien d'urgent.",Bourse,Faible
+Est-ce qu'une bourse est compatible avec un travail à temps partiel ?,Bourse,Faible
+J'aimerais recevoir le guide des aides sociales quand vous aurez un moment.,Bourse,Faible
+Quand ouvrira la campagne de renouvellement des bourses pour la prochaine année ?,Bourse,Faible
+Je suggère d'ajouter une page expliquant les différents échelons de bourse.,Bourse,Faible
+Je ne peux pas me connecter à la plateforme et l'examen en ligne commence dans une heure.,Technique,Haute
+"La plateforme plante au moment de déposer mon projet, la date limite est ce soir.",Technique,Haute
+Urgent : mon compte étudiant est bloqué et je dois passer un test en ligne aujourd'hui.,Technique,Haute
+Le serveur de dépôt des devoirs est en panne et le rendu ferme à minuit.,Technique,Haute
+"Mon compte universitaire a été piraté, quelqu'un envoie des messages en mon nom.",Technique,Haute
+Le wifi est totalement coupé dans la salle d'examen pendant l'épreuve en ligne.,Technique,Haute
+"Mot de passe refusé sur le portail, impossible de m'inscrire avant la clôture de ce soir.",Technique,Haute
+Les ordinateurs du laboratoire ne démarrent pas et notre TP noté a lieu maintenant.,Technique,Haute
+La session d'examen sur Moodle s'est fermée en plein milieu et mes réponses sont perdues.,Technique,Haute
+Le site d'inscription affiche une erreur serveur alors que c'est le dernier jour.,Technique,Haute
+J'ai perdu l'accès à ma messagerie et j'attends un code indispensable avant demain.,Technique,Haute
+Le vidéoprojecteur ne fonctionne pas et notre soutenance commence dans quelques minutes.,Technique,Haute
+"Une fuite de données semble exposer les mots de passe des étudiants sur le portail, intervention immédiate requise.",Technique,Haute
+La connexion wifi du bâtiment B est très instable depuis une semaine.,Technique,Moyenne
+Je n'arrive pas à réinitialiser le mot de passe de mon adresse mail universitaire.,Technique,Moyenne
+Mon cours n'apparaît pas dans mon espace Moodle alors que je suis inscrit.,Technique,Moyenne
+Plusieurs ordinateurs de la salle informatique sont en panne.,Technique,Moyenne
+Le logiciel nécessaire aux travaux pratiques n'est pas installé sur les postes du laboratoire.,Technique,Moyenne
+L'application de l'université se ferme toute seule sur mon téléphone.,Technique,Moyenne
+Je ne reçois plus les notifications de la plateforme pédagogique.,Technique,Moyenne
+Le téléchargement des supports de cours échoue avec un message d'erreur.,Technique,Moyenne
+L'imprimante réseau du département ne fonctionne plus depuis quelques jours.,Technique,Moyenne
+Ma licence étudiante pour le logiciel de développement a expiré.,Technique,Moyenne
+La connexion au VPN de l'université échoue depuis mon domicile.,Technique,Moyenne
+Mon profil affiche une mauvaise adresse mail et je ne peux pas la modifier sur le portail.,Technique,Moyenne
+Une prise réseau et un clavier sont défectueux dans la salle 12.,Technique,Moyenne
+Serait-il possible d'ajouter un mode sombre sur la plateforme pédagogique ?,Technique,Faible
+Comment configurer le wifi de l'université sur un nouvel ordinateur ?,Technique,Faible
+Je voudrais savoir quels logiciels sont disponibles gratuitement pour les étudiants.,Technique,Faible
+Petite suggestion pour améliorer l'affichage du portail sur mobile.,Technique,Faible
+"Où trouver le tutoriel d'utilisation de Moodle, ce n'est pas pressé.",Technique,Faible
+Est-il possible d'augmenter l'espace de stockage de la messagerie étudiante à l'avenir ?,Technique,Faible
+La photo de mon profil sur la plateforme s'affiche un peu floue.,Technique,Faible
+Il y a une faute d'orthographe sur la page d'accueil du site web.,Technique,Faible
+Quelle est la procédure pour changer mon mot de passe par précaution ?,Technique,Faible
+Peut-on installer un éditeur de code supplémentaire au laboratoire pour le semestre prochain ?,Technique,Faible
+J'aimerais des informations sur l'accès aux serveurs pour mes projets personnels.,Technique,Faible
+La souris d'un poste de la salle informatique est un peu usée.,Technique,Faible
+Quel navigateur est recommandé pour utiliser le portail étudiant ?,Technique,Faible
+La bibliothèque bloque mon quitus et je dois le déposer aujourd'hui pour soutenir.,Bibliothèque,Haute
+"Urgent, on me réclame une pénalité pour un livre déjà rendu et mon diplôme est bloqué avant demain.",Bibliothèque,Haute
+Mon compte de bibliothèque est suspendu et il me faut un ouvrage ce soir pour terminer mon mémoire à rendre demain.,Bibliothèque,Haute
+J'ai oublié mon ordinateur et mes documents dans la salle de lecture qui ferme dans quelques minutes.,Bibliothèque,Haute
+L'accès aux articles scientifiques est coupé alors que mon rapport de fin d'études est à remettre ce soir.,Bibliothèque,Haute
+"Sans attestation de non emprunt de la bibliothèque aujourd'hui, mon inscription en master sera refusée.",Bibliothèque,Haute
+"Le retour de mes livres n'a pas été enregistré et mon relevé de diplôme est retenu, la date limite est demain.",Bibliothèque,Haute
+"Une fuite d'eau inonde les rayons de la bibliothèque, il faut intervenir immédiatement.",Bibliothèque,Haute
+J'ai perdu un livre rare emprunté et le délai pour le déclarer expire aujourd'hui.,Bibliothèque,Haute
+Ma carte de lecteur est désactivée et l'examen à livre ouvert de demain exige un manuel de la bibliothèque.,Bibliothèque,Haute
+Je dois déposer mon mémoire au dépôt de la bibliothèque avant la fermeture ce soir et le guichet le refuse.,Bibliothèque,Haute
+"Un étudiant est enfermé dans la salle d'archives de la bibliothèque, c'est très urgent.",Bibliothèque,Haute
+Le quitus de bibliothèque est introuvable et le jury de soutenance se tient demain matin.,Bibliothèque,Haute
+Je souhaite prolonger l'emprunt d'un livre qui arrive à échéance la semaine prochaine.,Bibliothèque,Moyenne
+Une amende de retard apparaît sur mon compte alors que j'ai rendu l'ouvrage à temps.,Bibliothèque,Moyenne
+Le livre que j'ai réservé n'est toujours pas disponible après deux semaines.,Bibliothèque,Moyenne
+Je ne parviens pas à accéder à la bibliothèque numérique avec mon compte lecteur.,Bibliothèque,Moyenne
+Ma carte de bibliothèque est perdue et je voudrais la faire remplacer.,Bibliothèque,Moyenne
+Il n'y a pas assez d'exemplaires du manuel d'algorithmique pour la promotion.,Bibliothèque,Moyenne
+"L'ouvrage emprunté avait des pages déchirées, je ne veux pas en être tenu responsable.",Bibliothèque,Moyenne
+Le catalogue indique qu'un livre est disponible mais il est absent du rayon.,Bibliothèque,Moyenne
+Le chauffage de la salle de lecture est en panne depuis plusieurs jours.,Bibliothèque,Moyenne
+Le bruit dans la salle de lecture empêche de réviser correctement.,Bibliothèque,Moyenne
+Mon historique d'emprunts affiche un document que je n'ai jamais pris.,Bibliothèque,Moyenne
+La réservation d'une salle de travail en groupe à la bibliothèque n'a pas été confirmée.,Bibliothèque,Moyenne
+J'ai besoin de mon quitus de bibliothèque pour un dossier à préparer ce mois-ci.,Bibliothèque,Moyenne
+Quels sont les horaires d'ouverture de la bibliothèque pendant les vacances ?,Bibliothèque,Faible
+Pourriez-vous acquérir de nouveaux livres sur l'intelligence artificielle ?,Bibliothèque,Faible
+Combien de livres un étudiant peut-il emprunter en même temps ?,Bibliothèque,Faible
+"Je voudrais savoir comment réserver un ouvrage, simple renseignement.",Bibliothèque,Faible
+Suggestion : ajouter plus de prises électriques dans la salle de lecture un jour.,Bibliothèque,Faible
+La bibliothèque propose-t-elle une formation à la recherche documentaire ?,Bibliothèque,Faible
+Est-il possible de faire un don de livres à la bibliothèque ?,Bibliothèque,Faible
+Où sont rangés les romans et les revues dans les rayons ?,Bibliothèque,Faible
+Existe-t-il un guide pour rédiger la bibliographie d'un mémoire ?,Bibliothèque,Faible
+J'aimerais que la bibliothèque s'abonne à un magazine de programmation.,Bibliothèque,Faible
+"Les anciens mémoires peuvent-ils être consultés sur place, rien d'urgent.",Bibliothèque,Faible
+Comment s'inscrire à la bibliothèque pour la première fois ?,Bibliothèque,Faible
+La bibliothèque pourrait-elle ouvrir le samedi à l'avenir ?,Bibliothèque,Faible
+L'attestation de présence doit être remise à l'ambassade demain et la scolarité ne l'a pas signée.,Scolarité,Haute
+Mes notes du semestre ont disparu juste avant la délibération de cet après-midi.,Scolarité,Haute
+La date limite de réinscription est dépassée depuis ce matin à cause d'une erreur de l'administration.,Scolarité,Haute
+Je risque d'être exclu de la filière car mon inscription pédagogique n'est pas validée avant ce soir.,Scolarité,Haute
+"Urgent, mon diplôme comporte une erreur et je dois le présenter à un employeur demain.",Scolarité,Haute
+L'examen final a lieu dans une heure et mon nom est absent de la liste d'émargement.,Scolarité,Haute
+"Sans la convention de stage signée aujourd'hui, l'entreprise annule mon stage de fin d'études.",Scolarité,Haute
+Le choix de spécialité ferme à midi et mon dossier pédagogique est bloqué.,Scolarité,Haute
+On m'a mis zéro à un module et la liste des exclus sera arrêtée demain.,Scolarité,Haute
+Ma carte d'étudiant n'est pas prête et on refuse de me laisser entrer à l'examen ce matin.,Scolarité,Haute
+Il me faut immédiatement une attestation d'inscription pour éviter la perte de mon visa.,Scolarité,Haute
+La note de l'examen de mathématiques n'a pas encore été affichée sur mon relevé.,Scolarité,Moyenne
+Je demande la correction de ma date de naissance dans mon dossier d'inscription.,Scolarité,Moyenne
+Ma convention de stage attend la signature de l'administration depuis dix jours.,Scolarité,Moyenne
+J'ai été inscrit par erreur dans un module optionnel que je n'ai pas choisi.,Scolarité,Moyenne
+Je voudrais contester la délibération du jury concernant ma moyenne générale.,Scolarité,Moyenne
+Le certificat de scolarité délivré contient une mauvaise année universitaire.,Scolarité,Moyenne
+Ma demande d'équivalence de modules n'a toujours pas été étudiée.,Scolarité,Moyenne
+Le surveillant a noté une absence au cours alors que j'étais présent.,Scolarité,Moyenne
+Je souhaite déposer une réclamation sur la note de mon examen de réseaux.,Scolarité,Moyenne
+Ma demande de retrait d'inscription n'a pas été traitée.,Scolarité,Moyenne
+La liste des groupes de TP ne contient pas mon nom.,Scolarité,Moyenne
+Quand les notes du semestre seront-elles généralement publiées ?,Scolarité,Faible
+Je voudrais connaître le règlement concernant les absences aux cours.,Scolarité,Faible
+Quels documents faudra-t-il pour la réinscription de l'année prochaine ?,Scolarité,Faible
+Pouvez-vous m'expliquer le système de compensation entre les modules ?,Scolarité,Faible
+Existe-t-il une possibilité de double diplôme dans notre filière ?,Scolarité,Faible
+Je me demande quelles spécialités de master sont proposées par la faculté.,Scolarité,Faible
+Ce serait bien de recevoir le calendrier des examens par e-mail à l'avenir.,Scolarité,Faible
+"Comment obtenir la traduction d'un relevé de notes, quand ce sera possible ?",Scolarité,Faible
+Y aura-t-il une journée d'information sur l'orientation au printemps ?,Scolarité,Faible
+Combien d'absences sont tolérées dans un module de travaux dirigés ?,Scolarité,Faible
+Où retirer le formulaire de convention de stage pour cet été ?,Scolarité,Faible
+Ma bourse est coupée et je dois payer ma chambre universitaire avant demain.,Bourse,Haute
+Urgent : le dossier de renouvellement de la bourse sera rejeté ce soir faute d'une signature.,Bourse,Haute
+La banque a bloqué le virement de ma bourse et je n'ai plus d'argent pour manger.,Bourse,Haute
+"J'ai été rayé de la liste des boursiers et les paiements sont arrêtés, ma situation est critique.",Bourse,Haute
+La commission des aides sociales se réunit aujourd'hui et ma demande urgente n'est pas inscrite.,Bourse,Haute
+"Depuis la rentrée aucune allocation reçue, je vais devoir abandonner mes études cette semaine.",Bourse,Haute
+On me réclame le remboursement immédiat de la bourse sous quarante-huit heures par erreur.,Bourse,Haute
+Mon dossier de bourse à l'étranger doit partir demain et il manque la décision officielle.,Bourse,Haute
+Je suis expulsé du foyer ce soir parce que mon statut de boursier a été supprimé.,Bourse,Haute
+"Le délai pour corriger mon relevé bancaire de bourse expire à midi, sinon le versement est perdu.",Bourse,Haute
+"J'ai besoin d'une aide financière d'urgence, mes parents n'ont plus de revenus et je ne peux plus payer les repas.",Bourse,Haute
+Mon renouvellement de bourse n'apparaît pas encore dans la liste des bénéficiaires.,Bourse,Moyenne
+Le virement de l'allocation du mois dernier n'est pas arrivé sur mon compte.,Bourse,Moyenne
+Je conteste l'échelon de bourse qui m'a été attribué cette année.,Bourse,Moyenne
+J'ai fourni une attestation de revenus mais la commission des bourses la réclame encore.,Bourse,Moyenne
+Ma demande de logement social boursier reste sans réponse.,Bourse,Moyenne
+Le numéro de compte bancaire enregistré pour ma bourse contient une erreur.,Bourse,Moyenne
+J'ai reçu un avis de trop-perçu sur ma bourse que je ne comprends pas.,Bourse,Moyenne
+Mon dossier de prêt étudiant est incomplet selon la plateforme alors que tout a été envoyé.,Bourse,Moyenne
+La bourse de mérite promise après mes résultats n'a pas été attribuée.,Bourse,Moyenne
+Je voudrais signaler un changement de situation familiale pour mon dossier social.,Bourse,Moyenne
+La prime de rentrée des boursiers ne m'a pas été payée.,Bourse,Moyenne
+Les montants des bourses vont-ils être revalorisés l'année prochaine ?,Bourse,Faible
+Je voudrais savoir si les étudiants de master peuvent demander une allocation.,Bourse,Faible
+Pouvez-vous m'envoyer des informations sur les aides au logement ?,Bourse,Faible
+Quel est le plafond de revenu des parents pour avoir droit à la bourse ?,Bourse,Faible
+Y a-t-il des bourses pour un stage à l'étranger l'été prochain ?,Bourse,Faible
+Où télécharger le formulaire de demande de bourse pour plus tard ?,Bourse,Faible
+Peut-on cumuler une aide sociale et une bourse de mérite ?,Bourse,Faible
+Combien de temps dure en général l'étude d'un dossier de bourse ?,Bourse,Faible
+Ce serait pratique de recevoir un message à chaque versement à l'avenir.,Bourse,Faible
+Quelle est la différence entre le prêt universitaire et la bourse ?,Bourse,Faible
+Y aura-t-il une réunion d'information sur les aides financières ?,Bourse,Faible
+Le portail est inaccessible et je dois envoyer mon rapport en ligne dans une heure.,Technique,Haute
+"Urgent, Moodle refuse mon fichier alors que le devoir ferme ce soir.",Technique,Haute
+Mon mot de passe a été modifié par un inconnu et mes données sont exposées.,Technique,Haute
+Le réseau est coupé dans toute la faculté pendant l'évaluation en ligne.,Technique,Haute
+L'ordinateur du laboratoire a effacé mon projet que je dois présenter cet après-midi.,Technique,Haute
+Le test en ligne reste bloqué sur un écran blanc et le chronomètre continue.,Technique,Haute
+Impossible d'activer mon compte et l'inscription aux examens sur la plateforme ferme aujourd'hui.,Technique,Haute
+"J'ai reçu un faux message du portail, j'ai donné mon mot de passe et mon compte envoie des virus.",Technique,Haute
+Le serveur de base de données du TP noté est tombé en plein examen.,Technique,Haute
+"Une odeur de brûlé sort d'un ordinateur de la salle informatique, intervenez tout de suite.",Technique,Haute
+"La plateforme affiche les données personnelles des autres étudiants, il faut agir immédiatement.",Technique,Haute
+L'authentification sur le portail étudiant échoue une fois sur deux.,Technique,Moyenne
+Le projecteur de la salle de cours affiche une image coupée depuis la semaine dernière.,Technique,Moyenne
+Je ne peux pas installer le logiciel de simulation avec la licence fournie.,Technique,Moyenne
+La messagerie universitaire refuse l'envoi des pièces jointes.,Technique,Moyenne
+Le réseau internet du laboratoire est très lent pendant les travaux pratiques.,Technique,Moyenne
+Les vidéos des cours en ligne ne se chargent pas sur la plateforme.,Technique,Moyenne
+Mon compte Moodle affiche les cours de l'année précédente.,Technique,Moyenne
+La climatisation de la salle serveur et deux écrans sont en panne.,Technique,Moyenne
+Je reçois une erreur lorsque je tente de modifier mon profil sur le site.,Technique,Moyenne
+Le dépôt Git fourni pour le TP me refuse l'accès.,Technique,Moyenne
+L'application mobile ne synchronise plus mon calendrier.,Technique,Moyenne
+Pourrait-on proposer une application mobile pour le portail un jour ?,Technique,Faible
+"Comment synchroniser la messagerie universitaire avec mon téléphone, quand vous aurez le temps ?",Technique,Faible
+Quelle version de Python est installée sur les ordinateurs du laboratoire ?,Technique,Faible
+"L'interface de Moodle pourrait être plus claire, voici une idée d'amélioration.",Technique,Faible
+Existe-t-il un guide pour utiliser le VPN de l'université ?,Technique,Faible
+Serait-il possible de recevoir les notifications de la plateforme par SMS plus tard ?,Technique,Faible
+Un lien secondaire du site web de la faculté ne s'affiche pas correctement.,Technique,Faible
+Les étudiants ont-ils droit à une licence gratuite pour les outils de bureautique ?,Technique,Faible
+Quelle est la capacité de stockage prévue pour un compte étudiant ?,Technique,Faible
+J'aimerais savoir comment changer la langue du portail.,Technique,Faible
+Peut-on ajouter des prises réseau dans la salle de projet l'année prochaine ?,Technique,Faible
+Mon quitus de la bibliothèque est refusé et la clôture des dossiers de diplôme est aujourd'hui.,Bibliothèque,Haute
+La bibliothèque a bloqué ma carte de lecteur et je dois rendre mon mémoire demain avec les références.,Bibliothèque,Haute
+Urgent : un livre que j'ai rendu est déclaré perdu et ma soutenance est suspendue.,Bibliothèque,Haute
+La base de revues scientifiques de la bibliothèque est inaccessible et je dois soumettre mon article ce soir.,Bibliothèque,Haute
+J'ai laissé ma clé USB avec mon mémoire dans la salle de lecture qui ferme maintenant.,Bibliothèque,Haute
+Une amende injustifiée empêche la délivrance de mon quitus nécessaire avant demain.,Bibliothèque,Haute
+"Des étincelles sortent d'une prise dans la salle de lecture, il faut intervenir immédiatement.",Bibliothèque,Haute
+La bibliothèque exige le retour d'un ouvrage jamais emprunté et bloque mon inscription qui ferme ce soir.,Bibliothèque,Haute
+Le dépôt obligatoire de mon rapport à la bibliothèque expire à midi et personne ne répond.,Bibliothèque,Haute
+On m'a volé mon sac dans la bibliothèque il y a quelques minutes.,Bibliothèque,Haute
+Je risque de rater ma soutenance de demain car la bibliothèque n'a pas validé le dépôt de mon mémoire.,Bibliothèque,Haute
+La date de retour affichée pour mon livre emprunté est incorrecte.,Bibliothèque,Moyenne
+Je n'ai pas pu renouveler en ligne le prêt de deux ouvrages.,Bibliothèque,Moyenne
+Mes identifiants pour la base d'articles de la bibliothèque ne fonctionnent plus.,Bibliothèque,Moyenne
+Un livre rendu la semaine dernière figure encore sur mon compte lecteur.,Bibliothèque,Moyenne
+La salle de lecture ferme avant l'heure annoncée depuis plusieurs jours.,Bibliothèque,Moyenne
+J'ai abîmé un ouvrage emprunté et je voudrais savoir comment régulariser ma situation.,Bibliothèque,Moyenne
+La réservation de mon manuel a été annulée sans raison.,Bibliothèque,Moyenne
+Le poste de consultation du catalogue de la bibliothèque est hors service.,Bibliothèque,Moyenne
+Les éditions disponibles des livres de programmation sont dépassées et nous en avons besoin pour le module.,Bibliothèque,Moyenne
+On m'a facturé deux fois la même pénalité de retard à la bibliothèque.,Bibliothèque,Moyenne
+Ma carte de lecteur n'est pas reconnue au guichet de prêt.,Bibliothèque,Moyenne
+La bibliothèque possède-t-elle des livres en anglais sur le génie logiciel ?,Bibliothèque,Faible
+Quelle est la durée normale d'un prêt de document ?,Bibliothèque,Faible
+Pourrait-on installer un distributeur d'eau près de la salle de lecture à l'avenir ?,Bibliothèque,Faible
+J'aimerais proposer l'achat d'un ouvrage sur UML quand le budget le permettra.,Bibliothèque,Faible
+Comment consulter le catalogue en ligne depuis la maison ?,Bibliothèque,Faible
+Les anciens étudiants peuvent-ils continuer à emprunter des livres ?,Bibliothèque,Faible
+Y a-t-il une visite guidée de la bibliothèque pour les nouveaux ?,Bibliothèque,Faible
+Peut-on photocopier quelques pages d'une revue sur place ?,Bibliothèque,Faible
+Ce serait agréable d'avoir un espace détente à côté des rayons.,Bibliothèque,Faible
+"Quel est le montant habituel de l'amende en cas de retard, simple curiosité ?",Bibliothèque,Faible
+La bibliothèque sera-t-elle ouverte l'été prochain ?,Bibliothèque,Faible
